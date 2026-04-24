@@ -4,17 +4,17 @@ import { SectionHeader } from "@/components/SectionHeader";
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
-      { title: "About — Axiom Core" },
+      { title: "About — Nuvo Informatics" },
       {
         name: "description",
         content:
-          "Axiom Core is an HR tech firm engineered for organizations that won't tolerate variance. Methodology, principles, and team.",
+          "Nuvo Informatics is an HR tech firm engineered for organizations that won't tolerate variance. Methodology, principles, and team.",
       },
-      { property: "og:title", content: "About — Axiom Core" },
+      { property: "og:title", content: "About — Nuvo Informatics" },
       {
         property: "og:description",
         content:
-          "Surgical, authoritative, data-driven. The methodology behind Axiom Core.",
+          "Surgical, authoritative, data-driven. The methodology behind Nuvo Informatics.",
       },
     ],
   }),
@@ -40,7 +40,7 @@ function Page() {
             HR tech, <span className="text-gradient">engineered</span>.
           </h1>
           <p className="mt-6 max-w-2xl text-lg text-muted-foreground animate-fade-up" style={{ animationDelay: "0.2s" }}>
-            Axiom Core was founded on the belief that talent infrastructure
+            Nuvo Informatics was founded on the belief that talent infrastructure
             deserves the same precision as technical infrastructure. We're
             engineers, operators and recruiters who got tired of watching great
             companies lose to broken hiring processes.
@@ -76,7 +76,7 @@ function Page() {
               in JD-driven volume; founders losing months to misaligned hires.
             </p>
             <p>
-              Axiom Core is the firm we wanted to hire when we were on the
+              Nuvo Informatics is the firm we wanted to hire when we were on the
               other side of the table. <span className="text-foreground font-medium">Surgical, accountable, and built around outcomes.</span>
             </p>
           </div>

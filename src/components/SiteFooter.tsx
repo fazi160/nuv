@@ -8,7 +8,7 @@ export function SiteFooter() {
           <div className="flex items-center gap-3">
             <span className="block size-4 bg-gradient-brand" />
             <span className="font-mono text-sm font-bold uppercase tracking-[0.2em]">
-              Axiom<span className="text-gradient">.Core</span>
+              Nuvo<span className="text-gradient">.Core</span>
             </span>
           </div>
           <p className="mt-4 max-w-md text-sm text-muted-foreground">
@@ -42,7 +42,7 @@ export function SiteFooter() {
       </div>
       <div className="border-t border-border">
         <div className="mx-auto max-w-[1440px] px-6 md:px-8 py-5 flex flex-col md:flex-row items-center justify-between gap-3 font-mono text-[11px] uppercase tracking-widest text-muted-foreground">
-          <span>© {new Date().getFullYear()} Axiom Core. All systems aligned.</span>
+          <span>© {new Date().getFullYear()} Nuvo Informatics. All systems aligned.</span>
           <span>Built for organizations that don't tolerate variance.</span>
         </div>
       </div>

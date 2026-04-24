@@ -4,13 +4,13 @@ import { SectionHeader } from "@/components/SectionHeader";
 export const Route = createFileRoute("/recruitment")({
   head: () => ({
     meta: [
-      { title: "Recruitment Engine — Axiom Core" },
+      { title: "Recruitment Engine — Nuvo Informatics" },
       {
         name: "description",
         content:
           "Pre-vetted technical talent calibrated to your stack and culture. Median 14 days from brief to signed offer.",
       },
-      { property: "og:title", content: "Recruitment Engine — Axiom Core" },
+      { property: "og:title", content: "Recruitment Engine — Nuvo Informatics" },
       {
         property: "og:description",
         content:

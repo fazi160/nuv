@@ -31,13 +31,13 @@ export const Route = createRootRoute({
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Axiom Core — HR Tech for Recruitment, IT & Staff Augmentation" },
+      { title: "Nuvo Informatics — HR Tech for Recruitment, IT & Staff Augmentation" },
       {
         name: "description",
         content:
-          "Axiom Core engineers technical talent, IT services and embedded engineering pods for organizations that won't tolerate variance.",
+          "Nuvo Informatics engineers technical talent, IT services and embedded engineering pods for organizations that won't tolerate variance.",
       },
-      { name: "author", content: "Axiom Core" },
+      { name: "author", content: "Nuvo Informatics" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
