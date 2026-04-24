@@ -30,6 +30,13 @@ const SPECIALTIES = [
   ["Product & Design", "Senior PMs and design leaders for technical products."],
 ];
 
+const HR_SERVICES = [
+  ["Payroll Management", "End-to-end payroll processing, salary disbursement, payslips, reimbursements and year-end tax workings — accurate, on-time, every cycle."],
+  ["Statutory Management", "PF, ESI, PT, LWF, gratuity and labour-law filings handled by specialists. Zero-defect compliance with audit-grade documentation."],
+  ["HR Policy", "Drafting and modernizing employee handbooks, leave, POSH, code of conduct and performance frameworks aligned to your culture and law."],
+  ["HR Audit", "Independent diagnostic of your HR function — compliance, process, documentation and risk — delivered as a remediation roadmap."],
+];
+
 function Page() {
   return (
     <>
@@ -52,6 +59,32 @@ function Page() {
                 </div>
                 <h3 className="mt-4 text-xl font-bold">{t}</h3>
                 <p className="mt-2 text-sm text-muted-foreground">{d}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+      <section className="border-b border-border bg-surface">
+        <div className="mx-auto max-w-[1440px] px-6 md:px-8 py-24">
+          <SectionHeader
+            eyebrow="HR Services"
+            title={<>Beyond hiring — your <span className="text-gradient">complete HR backbone</span>.</>}
+            description="Payroll, statutory, policy and audit — operated by senior HR practitioners so your people function runs without variance."
+          />
+          <div className="mt-16 grid gap-px bg-border md:grid-cols-2">
+            {HR_SERVICES.map(([t, d], i) => (
+              <div
+                key={t}
+                className="bg-surface p-8 animate-fade-up flex gap-6"
+                style={{ animationDelay: `${i * 0.08}s` }}
+              >
+                <div className="shrink-0 size-10 bg-gradient-brand grid place-items-center font-mono text-xs font-bold text-primary-foreground">
+                  {String(i + 1).padStart(2, "0")}
+                </div>
+                <div>
+                  <h3 className="text-xl font-bold tracking-tight">{t}</h3>
+                  <p className="mt-2 text-sm text-muted-foreground text-pretty">{d}</p>
+                </div>
               </div>
             ))}
           </div>
