@@ -5,16 +5,16 @@ import { SectionHeader } from "@/components/SectionHeader";
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Contact — Axiom Core" },
+      { title: "Contact — Nuvo Informatics" },
       {
         name: "description",
         content:
           "Open a channel. 30-minute diagnostic to surface deficits and propose a sequencing plan.",
       },
-      { property: "og:title", content: "Contact — Axiom Core" },
+      { property: "og:title", content: "Contact — Nuvo Informatics" },
       {
         property: "og:description",
-        content: "Initiate sequence. Book a diagnostic with the Axiom Core team.",
+        content: "Initiate sequence. Book a diagnostic with the Nuvo Informatics team.",
       },
     ],
   }),

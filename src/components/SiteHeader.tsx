@@ -15,7 +15,7 @@ export function SiteHeader() {
         <Link to="/" className="flex items-center gap-3 group">
           <span className="block size-4 bg-gradient-brand transition-transform group-hover:rotate-45" />
           <span className="font-mono text-sm font-bold uppercase tracking-[0.2em]">
-            Axiom<span className="text-gradient">.Core</span>
+            Nuvo<span className="text-gradient">.Informatics</span>
           </span>
         </Link>
         <nav className="hidden h-full items-stretch font-mono text-xs md:flex">

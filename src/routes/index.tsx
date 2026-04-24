@@ -4,13 +4,13 @@ import { SectionHeader } from "@/components/SectionHeader";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Axiom Core — HR Tech for Recruitment, IT & Staff Augmentation" },
+      { title: "Nuvo Informatics — HR Tech for Recruitment, IT & Staff Augmentation" },
       {
         name: "description",
         content:
           "Calculate organizational deficits and machine the exact technical talent and IT capacity required. Recruitment, IT services and embedded pods.",
       },
-      { property: "og:title", content: "Axiom Core — HR Tech, Engineered" },
+      { property: "og:title", content: "Nuvo Informatics — HR Tech, Engineered" },
       {
         property: "og:description",
         content:
