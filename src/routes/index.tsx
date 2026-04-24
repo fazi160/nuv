@@ -24,10 +24,10 @@ export const Route = createFileRoute("/")({
 const SERVICES = [
   {
     code: "01",
-    name: "Recruitment Engine",
+    name: "HR Services",
     to: "/recruitment" as const,
     blurb:
-      "Pre-vetted, top-percentile technical talent — sourced, calibrated, and locked into your org structure.",
+      "Recruitment, payroll, statutory compliance, HR policy and audit — your complete people function, operated with precision.",
     metric: "14d avg time-to-lock",
   },
   {
