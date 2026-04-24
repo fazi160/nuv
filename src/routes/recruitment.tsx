@@ -1,0 +1,133 @@
+import { createFileRoute, Link } from "@tanstack/react-router";
+import { SectionHeader } from "@/components/SectionHeader";
+
+export const Route = createFileRoute("/recruitment")({
+  head: () => ({
+    meta: [
+      { title: "Recruitment Engine — Axiom Core" },
+      {
+        name: "description",
+        content:
+          "Pre-vetted technical talent calibrated to your stack and culture. Median 14 days from brief to signed offer.",
+      },
+      { property: "og:title", content: "Recruitment Engine — Axiom Core" },
+      {
+        property: "og:description",
+        content:
+          "Top-percentile engineers, product, and data talent. Locked into your org with < 0.5% 12-month attrition.",
+      },
+    ],
+  }),
+  component: Page,
+});
+
+const SPECIALTIES = [
+  ["Engineering Leadership", "VP, Director, Staff+ — calibrated for scale, ego, and clarity."],
+  ["Backend & Infra", "Distributed systems, Rust, Go, Kubernetes, low-latency platforms."],
+  ["Frontend & Product", "React, performance-obsessed, design-system fluent."],
+  ["Data & ML", "Applied ML, MLOps, data platform, quantitative."],
+  ["Security", "AppSec, cloud security, SRE-adjacent."],
+  ["Product & Design", "Senior PMs and design leaders for technical products."],
+];
+
+function Page() {
+  return (
+    <>
+      <Hero />
+      <section className="border-b border-border">
+        <div className="mx-auto max-w-[1440px] px-6 md:px-8 py-24">
+          <SectionHeader
+            eyebrow="Specialties"
+            title={<>We recruit where <span className="text-gradient">precision matters most</span>.</>}
+          />
+          <div className="mt-16 grid gap-px bg-border md:grid-cols-2 lg:grid-cols-3">
+            {SPECIALTIES.map(([t, d], i) => (
+              <div
+                key={t}
+                className="bg-background p-8 animate-fade-up"
+                style={{ animationDelay: `${i * 0.06}s` }}
+              >
+                <div className="font-mono text-[11px] uppercase tracking-widest text-primary">
+                  {String(i + 1).padStart(2, "0")}
+                </div>
+                <h3 className="mt-4 text-xl font-bold">{t}</h3>
+                <p className="mt-2 text-sm text-muted-foreground">{d}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+      <Process />
+      <CTA />
+    </>
+  );
+}
+
+function Hero() {
+  return (
+    <section className="relative border-b border-border overflow-hidden">
+      <div className="absolute inset-0 bg-grid opacity-20 pointer-events-none" />
+      <div
+        className="absolute -top-40 right-0 size-[500px] rounded-full pointer-events-none"
+        style={{ background: "var(--gradient-glow)" }}
+      />
+      <div className="relative mx-auto max-w-[1440px] px-6 md:px-8 py-24 lg:py-32">
+        <div className="font-mono text-[11px] uppercase tracking-[0.25em] text-primary animate-fade-up">
+          Module 01 · Recruitment Engine
+        </div>
+        <h1 className="mt-6 max-w-4xl text-5xl lg:text-7xl font-bold tracking-tighter leading-[1.02] animate-fade-up" style={{ animationDelay: "0.1s" }}>
+          Talent, machined to <span className="text-gradient">99.8% fit</span>.
+        </h1>
+        <p className="mt-6 max-w-2xl text-lg text-muted-foreground animate-fade-up" style={{ animationDelay: "0.2s" }}>
+          Stop running the same broken pipeline. We replace volume sourcing with
+          calibrated matching — a tight shortlist of pre-vetted candidates,
+          measured against your exact technical, cultural and operational signals.
+        </p>
+      </div>
+    </section>
+  );
+}
+
+function Process() {
+  const steps = [
+    ["Brief", "60-minute diagnostic. We extract the real requirement, not the JD."],
+    ["Source", "Network + targeted outbound. Quality over reach."],
+    ["Calibrate", "Two rounds of internal vetting before you see a profile."],
+    ["Lock", "Tight shortlist (3-5). Offer support. Replacement guarantee."],
+  ];
+  return (
+    <section className="border-b border-border bg-surface">
+      <div className="mx-auto max-w-[1440px] px-6 md:px-8 py-24">
+        <SectionHeader eyebrow="Process" title={<>How a search runs.</>} />
+        <div className="mt-16 grid gap-px bg-border md:grid-cols-4">
+          {steps.map(([t, d], i) => (
+            <div key={t} className="bg-surface p-8 animate-fade-up" style={{ animationDelay: `${i * 0.08}s` }}>
+              <div className="font-mono text-xs text-primary">PHASE {String(i + 1).padStart(2, "0")}</div>
+              <div className="mt-6 text-xl font-bold">{t}</div>
+              <p className="mt-3 text-sm text-muted-foreground">{d}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function CTA() {
+  return (
+    <section className="relative overflow-hidden">
+      <div className="absolute inset-0 pointer-events-none" style={{ background: "var(--gradient-glow)" }} />
+      <div className="relative mx-auto max-w-[1440px] px-6 md:px-8 py-20 text-center">
+        <h2 className="text-3xl md:text-4xl font-bold tracking-tighter">
+          Have a critical role to lock?
+        </h2>
+        <Link
+          to="/contact"
+          className="mt-8 inline-flex bg-gradient-brand text-primary-foreground px-8 py-4 font-mono text-xs font-bold uppercase tracking-[0.2em] glow-brand"
+        >
+          Brief us →
+        </Link>
+      </div>
+    </section>
+  );
+}
