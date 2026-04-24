@@ -30,6 +30,13 @@ const SPECIALTIES = [
   ["Product & Design", "Senior PMs and design leaders for technical products."],
 ];
 
+const HR_SERVICES = [
+  ["Payroll Management", "End-to-end payroll processing, salary disbursement, payslips, reimbursements and year-end tax workings — accurate, on-time, every cycle."],
+  ["Statutory Management", "PF, ESI, PT, LWF, gratuity and labour-law filings handled by specialists. Zero-defect compliance with audit-grade documentation."],
+  ["HR Policy", "Drafting and modernizing employee handbooks, leave, POSH, code of conduct and performance frameworks aligned to your culture and law."],
+  ["HR Audit", "Independent diagnostic of your HR function — compliance, process, documentation and risk — delivered as a remediation roadmap."],
+];
+
 function Page() {
   return (
     <>
