@@ -66,10 +66,7 @@ function Hero() {
       <div className="absolute inset-0 bg-grid opacity-20 pointer-events-none" />
       <div className="absolute -top-40 left-0 size-[500px] rounded-full pointer-events-none" style={{ background: "var(--gradient-glow)" }} />
       <div className="relative mx-auto max-w-[1440px] px-6 md:px-8 py-24 lg:py-32">
-        <div className="font-mono text-[11px] uppercase tracking-[0.25em] text-primary animate-fade-up">
-          Module 02 · IT Services
-        </div>
-        <h1 className="mt-6 max-w-4xl text-5xl lg:text-7xl font-bold tracking-tighter leading-[1.02] animate-fade-up" style={{ animationDelay: "0.1s" }}>
+        <h1 className="max-w-4xl text-5xl lg:text-7xl font-bold tracking-tighter leading-[1.02] animate-fade-up" style={{ animationDelay: "0.1s" }}>
           Infrastructure that holds <span className="text-gradient">under load</span>.
         </h1>
         <p className="mt-6 max-w-2xl text-lg text-muted-foreground animate-fade-up" style={{ animationDelay: "0.2s" }}>
