@@ -1,4 +1,5 @@
 import { Link } from "@tanstack/react-router";
+import { Linkedin, Instagram, Facebook } from "lucide-react";
 
 export function SiteFooter() {
   return (
@@ -18,6 +19,35 @@ export function SiteFooter() {
           <div className="mt-6 inline-flex items-center gap-2 border border-border bg-background px-3 py-1.5 font-mono text-[11px] uppercase tracking-widest text-muted-foreground">
             <span className="size-1.5 rounded-full bg-primary animate-pulse-dot" />
             Protocol 4.0 — Live
+          </div>
+          <div className="mt-6 flex items-center gap-3">
+            <a
+              href="https://www.linkedin.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn"
+              className="size-9 grid place-items-center border border-border hover:border-primary hover:text-primary transition-colors"
+            >
+              <Linkedin className="size-4" />
+            </a>
+            <a
+              href="https://www.instagram.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram"
+              className="size-9 grid place-items-center border border-border hover:border-primary hover:text-primary transition-colors"
+            >
+              <Instagram className="size-4" />
+            </a>
+            <a
+              href="https://www.facebook.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Facebook"
+              className="size-9 grid place-items-center border border-border hover:border-primary hover:text-primary transition-colors"
+            >
+              <Facebook className="size-4" />
+            </a>
           </div>
         </div>
         <div>
