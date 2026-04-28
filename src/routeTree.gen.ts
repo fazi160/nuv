@@ -9,6 +9,7 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
+import { Route as TrainingsRouteImport } from './routes/trainings'
 import { Route as StaffAugmentationRouteImport } from './routes/staff-augmentation'
 import { Route as RecruitmentRouteImport } from './routes/recruitment'
 import { Route as ItServicesRouteImport } from './routes/it-services'
@@ -16,6 +17,11 @@ import { Route as ContactRouteImport } from './routes/contact'
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as IndexRouteImport } from './routes/index'
 
+const TrainingsRoute = TrainingsRouteImport.update({
+  id: '/trainings',
+  path: '/trainings',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const StaffAugmentationRoute = StaffAugmentationRouteImport.update({
   id: '/staff-augmentation',
   path: '/staff-augmentation',
@@ -54,6 +60,7 @@ export interface FileRoutesByFullPath {
   '/it-services': typeof ItServicesRoute
   '/recruitment': typeof RecruitmentRoute
   '/staff-augmentation': typeof StaffAugmentationRoute
+  '/trainings': typeof TrainingsRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -62,6 +69,7 @@ export interface FileRoutesByTo {
   '/it-services': typeof ItServicesRoute
   '/recruitment': typeof RecruitmentRoute
   '/staff-augmentation': typeof StaffAugmentationRoute
+  '/trainings': typeof TrainingsRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -71,6 +79,7 @@ export interface FileRoutesById {
   '/it-services': typeof ItServicesRoute
   '/recruitment': typeof RecruitmentRoute
   '/staff-augmentation': typeof StaffAugmentationRoute
+  '/trainings': typeof TrainingsRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -81,6 +90,7 @@ export interface FileRouteTypes {
     | '/it-services'
     | '/recruitment'
     | '/staff-augmentation'
+    | '/trainings'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -89,6 +99,7 @@ export interface FileRouteTypes {
     | '/it-services'
     | '/recruitment'
     | '/staff-augmentation'
+    | '/trainings'
   id:
     | '__root__'
     | '/'
@@ -97,6 +108,7 @@ export interface FileRouteTypes {
     | '/it-services'
     | '/recruitment'
     | '/staff-augmentation'
+    | '/trainings'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -106,10 +118,18 @@ export interface RootRouteChildren {
   ItServicesRoute: typeof ItServicesRoute
   RecruitmentRoute: typeof RecruitmentRoute
   StaffAugmentationRoute: typeof StaffAugmentationRoute
+  TrainingsRoute: typeof TrainingsRoute
 }
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
+    '/trainings': {
+      id: '/trainings'
+      path: '/trainings'
+      fullPath: '/trainings'
+      preLoaderRoute: typeof TrainingsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/staff-augmentation': {
       id: '/staff-augmentation'
       path: '/staff-augmentation'
@@ -162,6 +182,7 @@ const rootRouteChildren: RootRouteChildren = {
   ItServicesRoute: ItServicesRoute,
   RecruitmentRoute: RecruitmentRoute,
   StaffAugmentationRoute: StaffAugmentationRoute,
+  TrainingsRoute: TrainingsRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
