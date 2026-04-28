@@ -46,8 +46,13 @@ function Page() {
           <div className="mt-16 grid gap-px bg-border md:grid-cols-2 lg:grid-cols-3">
             {CAPABILITIES.map((c, i) => (
               <div key={c.code} className="bg-background p-8 animate-fade-up" style={{ animationDelay: `${i * 0.06}s` }}>
-                <div className="font-mono text-[11px] uppercase tracking-widest text-primary">{c.code}</div>
-                <h3 className="mt-4 text-xl font-bold">{c.t}</h3>
+                <div className="flex items-center justify-between">
+                  <div className="size-12 grid place-items-center bg-gradient-brand text-primary-foreground glow-brand">
+                    <c.Icon className="size-6" strokeWidth={1.75} />
+                  </div>
+                  <div className="font-mono text-[11px] uppercase tracking-widest text-primary">{c.code}</div>
+                </div>
+                <h3 className="mt-5 text-xl font-bold">{c.t}</h3>
                 <p className="mt-2 text-sm text-muted-foreground">{c.d}</p>
               </div>
             ))}
