@@ -22,14 +22,14 @@ export const Route = createFileRoute("/it-services")({
   component: Page,
 });
 
-const CAPABILITIES = [
-  { code: "CLD", t: "Cloud Architecture", d: "AWS, GCP and Azure designs that survive scale, audits and your CFO." },
-  { code: "DEV", t: "DevOps & Platform", d: "K8s, Terraform, CI/CD, observability — built to be handed back, not held hostage." },
-  { code: "SEC", t: "Security & Compliance", d: "SOC 2, ISO 27001, penetration testing, AppSec reviews." },
-  { code: "DAT", t: "Data Platforms", d: "Warehouses, lakes, streaming pipelines, governance." },
-  { code: "MGD", t: "Managed Services", d: "24/7 SRE coverage with named senior engineers — not an L1 tier." },
-  { code: "MOD", t: "Modernization", d: "Legacy → cloud-native. Zero-downtime cutovers, measured deliveries." },
-  { code: "WEB", t: "Website & Product Development", d: "Custom websites, web apps and full product builds — design, engineering and launch under one roof." },
+const CAPABILITIES: { code: string; t: string; d: string; Icon: LucideIcon }[] = [
+  { code: "CLD", t: "Cloud Architecture", d: "AWS, GCP and Azure designs that survive scale, audits and your CFO.", Icon: Cloud },
+  { code: "DEV", t: "DevOps & Platform", d: "K8s, Terraform, CI/CD, observability — built to be handed back, not held hostage.", Icon: Cog },
+  { code: "SEC", t: "Security & Compliance", d: "SOC 2, ISO 27001, penetration testing, AppSec reviews.", Icon: ShieldCheck },
+  { code: "DAT", t: "Data Platforms", d: "Warehouses, lakes, streaming pipelines, governance.", Icon: Database },
+  { code: "MGD", t: "Managed Services", d: "24/7 SRE coverage with named senior engineers — not an L1 tier.", Icon: Headphones },
+  { code: "MOD", t: "Modernization", d: "Legacy → cloud-native. Zero-downtime cutovers, measured deliveries.", Icon: Rocket },
+  { code: "WEB", t: "Website & Product Development", d: "Custom websites, web apps and full product builds — design, engineering and launch under one roof.", Icon: Globe },
 ];
 
 function Page() {
