@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SectionHeader } from "@/components/SectionHeader";
+import { Cloud, Cog, ShieldCheck, Database, Headphones, Rocket, Globe, type LucideIcon } from "lucide-react";
 
 export const Route = createFileRoute("/it-services")({
   head: () => ({
@@ -21,14 +22,14 @@ export const Route = createFileRoute("/it-services")({
   component: Page,
 });
 
-const CAPABILITIES = [
-  { code: "CLD", t: "Cloud Architecture", d: "AWS, GCP and Azure designs that survive scale, audits and your CFO." },
-  { code: "DEV", t: "DevOps & Platform", d: "K8s, Terraform, CI/CD, observability — built to be handed back, not held hostage." },
-  { code: "SEC", t: "Security & Compliance", d: "SOC 2, ISO 27001, penetration testing, AppSec reviews." },
-  { code: "DAT", t: "Data Platforms", d: "Warehouses, lakes, streaming pipelines, governance." },
-  { code: "MGD", t: "Managed Services", d: "24/7 SRE coverage with named senior engineers — not an L1 tier." },
-  { code: "MOD", t: "Modernization", d: "Legacy → cloud-native. Zero-downtime cutovers, measured deliveries." },
-  { code: "WEB", t: "Website & Product Development", d: "Custom websites, web apps and full product builds — design, engineering and launch under one roof." },
+const CAPABILITIES: { code: string; t: string; d: string; Icon: LucideIcon }[] = [
+  { code: "CLD", t: "Cloud Architecture", d: "AWS, GCP and Azure designs that survive scale, audits and your CFO.", Icon: Cloud },
+  { code: "DEV", t: "DevOps & Platform", d: "K8s, Terraform, CI/CD, observability — built to be handed back, not held hostage.", Icon: Cog },
+  { code: "SEC", t: "Security & Compliance", d: "SOC 2, ISO 27001, penetration testing, AppSec reviews.", Icon: ShieldCheck },
+  { code: "DAT", t: "Data Platforms", d: "Warehouses, lakes, streaming pipelines, governance.", Icon: Database },
+  { code: "MGD", t: "Managed Services", d: "24/7 SRE coverage with named senior engineers — not an L1 tier.", Icon: Headphones },
+  { code: "MOD", t: "Modernization", d: "Legacy → cloud-native. Zero-downtime cutovers, measured deliveries.", Icon: Rocket },
+  { code: "WEB", t: "Website & Product Development", d: "Custom websites, web apps and full product builds — design, engineering and launch under one roof.", Icon: Globe },
 ];
 
 function Page() {
@@ -45,8 +46,13 @@ function Page() {
           <div className="mt-16 grid gap-px bg-border md:grid-cols-2 lg:grid-cols-3">
             {CAPABILITIES.map((c, i) => (
               <div key={c.code} className="bg-background p-8 animate-fade-up" style={{ animationDelay: `${i * 0.06}s` }}>
-                <div className="font-mono text-[11px] uppercase tracking-widest text-primary">{c.code}</div>
-                <h3 className="mt-4 text-xl font-bold">{c.t}</h3>
+                <div className="flex items-center justify-between">
+                  <div className="size-12 grid place-items-center bg-gradient-brand text-primary-foreground glow-brand">
+                    <c.Icon className="size-6" strokeWidth={1.75} />
+                  </div>
+                  <div className="font-mono text-[11px] uppercase tracking-widest text-primary">{c.code}</div>
+                </div>
+                <h3 className="mt-5 text-xl font-bold">{c.t}</h3>
                 <p className="mt-2 text-sm text-muted-foreground">{c.d}</p>
               </div>
             ))}

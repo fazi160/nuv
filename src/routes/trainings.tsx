@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SectionHeader } from "@/components/SectionHeader";
+import { Code2, Server, ShieldCheck, Users2, BrainCircuit, TestTube2, type LucideIcon } from "lucide-react";
 
 export const Route = createFileRoute("/trainings")({
   head: () => ({
@@ -21,30 +22,36 @@ export const Route = createFileRoute("/trainings")({
   component: Page,
 });
 
-const PROGRAMS = [
+const PROGRAMS: { t: string; d: string; Icon: LucideIcon }[] = [
   {
     t: "Website & Mobile App Development",
     d: "Full-stack web (React, Next.js, Node) and mobile (React Native, Flutter) bootcamps — from fundamentals to deployment.",
+    Icon: Code2,
   },
   {
     t: "DevOps Engineering",
     d: "CI/CD pipelines, Docker, Kubernetes, Terraform, observability and cloud-native operations on AWS / Azure / GCP.",
+    Icon: Server,
   },
   {
     t: "Cybersecurity Training",
     d: "Defensive and offensive security: network hardening, OWASP, SIEM, ethical hacking, incident response, compliance.",
+    Icon: ShieldCheck,
   },
   {
     t: "Corporate Trainings",
     d: "Tailored upskilling for engineering and business teams — Agile, cloud transformation, AI literacy, plus management trainings including HR, soft skills, role management, leadership, change management and employee engagement.",
+    Icon: Users2,
   },
   {
     t: "Data & AI",
     d: "Python for data, SQL, machine learning, LLM application development and MLOps fundamentals.",
+    Icon: BrainCircuit,
   },
   {
     t: "Quality Engineering",
     d: "Manual & automated testing, Selenium, Cypress, Playwright, performance and API testing.",
+    Icon: TestTube2,
   },
 ];
 
@@ -61,14 +68,17 @@ function Page() {
             description="Every program is designed and delivered by senior engineers actively shipping in production — not career trainers."
           />
           <div className="mt-16 grid gap-px bg-border md:grid-cols-2 lg:grid-cols-3">
-            {PROGRAMS.map((p, i) => (
+            {PROGRAMS.map(({ t, d, Icon }, i) => (
               <div
-                key={p.t}
+                key={t}
                 className="bg-background p-8 animate-fade-up"
                 style={{ animationDelay: `${i * 0.06}s` }}
               >
-                <h3 className="text-xl font-bold">{p.t}</h3>
-                <p className="mt-2 text-sm text-muted-foreground">{p.d}</p>
+                <div className="size-12 grid place-items-center bg-gradient-brand text-primary-foreground glow-brand">
+                  <Icon className="size-6" strokeWidth={1.75} />
+                </div>
+                <h3 className="mt-5 text-xl font-bold">{t}</h3>
+                <p className="mt-2 text-sm text-muted-foreground">{d}</p>
               </div>
             ))}
           </div>
@@ -124,8 +134,8 @@ function Hero() {
           className="max-w-4xl text-5xl lg:text-7xl font-bold tracking-tighter leading-[1.02] animate-fade-up"
           style={{ animationDelay: "0.1s" }}
         >
-          Website Development, Mobile App Development, DevOps,{" "}
-          <span className="text-gradient">Cybersecurity and AI</span>.
+          Web and Mobile App Development, DevOps,{" "}
+          <span className="text-gradient">Cybersecurity and more</span>.
         </h1>
         <p
           className="mt-6 max-w-2xl text-lg text-muted-foreground animate-fade-up"

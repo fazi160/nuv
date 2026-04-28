@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SectionHeader } from "@/components/SectionHeader";
+import { Crown, Server, Layout, Brain, ShieldCheck, Compass, Wallet, FileCheck2, BookOpen, ClipboardCheck, type LucideIcon } from "lucide-react";
 
 export const Route = createFileRoute("/recruitment")({
   head: () => ({
@@ -21,20 +22,20 @@ export const Route = createFileRoute("/recruitment")({
   component: Page,
 });
 
-const SPECIALTIES = [
-  ["Engineering Leadership", "VP, Director, Staff+ — calibrated for scale, ego, and clarity."],
-  ["Backend & Infra", "Distributed systems, Rust, Go, Kubernetes, low-latency platforms."],
-  ["Frontend & Product", "React, performance-obsessed, design-system fluent."],
-  ["Data & ML", "Applied ML, MLOps, data platform, quantitative."],
-  ["Security", "AppSec, cloud security, SRE-adjacent."],
-  ["Product & Design", "Senior PMs and design leaders for technical products."],
+const SPECIALTIES: [string, string, LucideIcon][] = [
+  ["Engineering Leadership", "VP, Director, Staff+ — calibrated for scale, ego, and clarity.", Crown],
+  ["Backend & Infra", "Distributed systems, Rust, Go, Kubernetes, low-latency platforms.", Server],
+  ["Frontend & Product", "React, performance-obsessed, design-system fluent.", Layout],
+  ["Data & ML", "Applied ML, MLOps, data platform, quantitative.", Brain],
+  ["Security", "AppSec, cloud security, SRE-adjacent.", ShieldCheck],
+  ["Product & Design", "Senior PMs and design leaders for technical products.", Compass],
 ];
 
-const HR_SERVICES = [
-  ["Payroll Management", "End-to-end payroll processing, salary disbursement, payslips, reimbursements and year-end tax workings — accurate, on-time, every cycle."],
-  ["Statutory Management", "PF, ESI, PT, LWF, gratuity and labour-law filings handled by specialists. Zero-defect compliance with audit-grade documentation."],
-  ["HR Policy", "Drafting and modernizing employee handbooks, leave, POSH, code of conduct and performance frameworks aligned to your culture and law."],
-  ["HR Audit", "Independent diagnostic of your HR function — compliance, process, documentation and risk — delivered as a remediation roadmap."],
+const HR_SERVICES: [string, string, LucideIcon][] = [
+  ["Payroll Management", "End-to-end payroll processing, salary disbursement, payslips, reimbursements and year-end tax workings — accurate, on-time, every cycle.", Wallet],
+  ["Statutory Management", "PF, ESI, PT, LWF, gratuity and labour-law filings handled by specialists. Zero-defect compliance with audit-grade documentation.", FileCheck2],
+  ["HR Policy", "Drafting and modernizing employee handbooks, leave, POSH, code of conduct and performance frameworks aligned to your culture and law.", BookOpen],
+  ["HR Audit", "Independent diagnostic of your HR function — compliance, process, documentation and risk — delivered as a remediation roadmap.", ClipboardCheck],
 ];
 
 function Page() {
@@ -48,16 +49,16 @@ function Page() {
             title={<>We recruit where <span className="text-gradient">precision matters most</span>.</>}
           />
           <div className="mt-16 grid gap-px bg-border md:grid-cols-2 lg:grid-cols-3">
-            {SPECIALTIES.map(([t, d], i) => (
+            {SPECIALTIES.map(([t, d, Icon], i) => (
               <div
                 key={t}
                 className="bg-background p-8 animate-fade-up"
                 style={{ animationDelay: `${i * 0.06}s` }}
               >
-                <div className="font-mono text-[11px] uppercase tracking-widest text-primary">
-                  {String(i + 1).padStart(2, "0")}
+                <div className="size-12 grid place-items-center bg-gradient-brand text-primary-foreground glow-brand">
+                  <Icon className="size-6" strokeWidth={1.75} />
                 </div>
-                <h3 className="mt-4 text-xl font-bold">{t}</h3>
+                <h3 className="mt-5 text-xl font-bold">{t}</h3>
                 <p className="mt-2 text-sm text-muted-foreground">{d}</p>
               </div>
             ))}
@@ -72,14 +73,14 @@ function Page() {
             description="Payroll, statutory, policy and audit — operated by senior HR practitioners so your people function runs without variance."
           />
           <div className="mt-16 grid gap-px bg-border md:grid-cols-2">
-            {HR_SERVICES.map(([t, d], i) => (
+            {HR_SERVICES.map(([t, d, Icon], i) => (
               <div
                 key={t}
                 className="bg-surface p-8 animate-fade-up flex gap-6"
                 style={{ animationDelay: `${i * 0.08}s` }}
               >
-                <div className="shrink-0 size-10 bg-gradient-brand grid place-items-center font-mono text-xs font-bold text-primary-foreground">
-                  {String(i + 1).padStart(2, "0")}
+                <div className="shrink-0 size-12 bg-gradient-brand grid place-items-center text-primary-foreground glow-brand">
+                  <Icon className="size-6" strokeWidth={1.75} />
                 </div>
                 <div>
                   <h3 className="text-xl font-bold tracking-tight">{t}</h3>
