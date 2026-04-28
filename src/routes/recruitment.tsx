@@ -22,20 +22,20 @@ export const Route = createFileRoute("/recruitment")({
   component: Page,
 });
 
-const SPECIALTIES = [
-  ["Engineering Leadership", "VP, Director, Staff+ — calibrated for scale, ego, and clarity."],
-  ["Backend & Infra", "Distributed systems, Rust, Go, Kubernetes, low-latency platforms."],
-  ["Frontend & Product", "React, performance-obsessed, design-system fluent."],
-  ["Data & ML", "Applied ML, MLOps, data platform, quantitative."],
-  ["Security", "AppSec, cloud security, SRE-adjacent."],
-  ["Product & Design", "Senior PMs and design leaders for technical products."],
+const SPECIALTIES: [string, string, LucideIcon][] = [
+  ["Engineering Leadership", "VP, Director, Staff+ — calibrated for scale, ego, and clarity.", Crown],
+  ["Backend & Infra", "Distributed systems, Rust, Go, Kubernetes, low-latency platforms.", Server],
+  ["Frontend & Product", "React, performance-obsessed, design-system fluent.", Layout],
+  ["Data & ML", "Applied ML, MLOps, data platform, quantitative.", Brain],
+  ["Security", "AppSec, cloud security, SRE-adjacent.", ShieldCheck],
+  ["Product & Design", "Senior PMs and design leaders for technical products.", Compass],
 ];
 
-const HR_SERVICES = [
-  ["Payroll Management", "End-to-end payroll processing, salary disbursement, payslips, reimbursements and year-end tax workings — accurate, on-time, every cycle."],
-  ["Statutory Management", "PF, ESI, PT, LWF, gratuity and labour-law filings handled by specialists. Zero-defect compliance with audit-grade documentation."],
-  ["HR Policy", "Drafting and modernizing employee handbooks, leave, POSH, code of conduct and performance frameworks aligned to your culture and law."],
-  ["HR Audit", "Independent diagnostic of your HR function — compliance, process, documentation and risk — delivered as a remediation roadmap."],
+const HR_SERVICES: [string, string, LucideIcon][] = [
+  ["Payroll Management", "End-to-end payroll processing, salary disbursement, payslips, reimbursements and year-end tax workings — accurate, on-time, every cycle.", Wallet],
+  ["Statutory Management", "PF, ESI, PT, LWF, gratuity and labour-law filings handled by specialists. Zero-defect compliance with audit-grade documentation.", FileCheck2],
+  ["HR Policy", "Drafting and modernizing employee handbooks, leave, POSH, code of conduct and performance frameworks aligned to your culture and law.", BookOpen],
+  ["HR Audit", "Independent diagnostic of your HR function — compliance, process, documentation and risk — delivered as a remediation roadmap.", ClipboardCheck],
 ];
 
 function Page() {
