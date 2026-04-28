@@ -53,7 +53,7 @@ function Page() {
             <div className="space-y-6">
               {[
                 ["EMAIL", "nuvoinformatics@gmail.com"],
-                ["ADDRESS", "1st Floor, Nest Ernakulam, Kerala, India"],
+                ["ADDRESS", "1st Floor, Nest, Ernakulam, Kerala, India"],
               ].map(([l, v]) => (
                 <div key={l} className="border border-border p-5 hover:border-primary transition-colors">
                   <div className="font-mono text-[11px] uppercase tracking-widest text-muted-foreground">{l}</div>
@@ -67,7 +67,7 @@ function Page() {
               </div>
               <div className="mt-3 text-2xl font-bold">Within 4 business hours.</div>
               <p className="mt-2 text-sm text-muted-foreground">
-                Mon–Fri · 09:00–19:00 CET. After hours, expect a reply by 10:00 next business day.
+                Mon–Fri · 09:00 AM – 06:00 PM IST. After hours, expect a reply by 10:00 next business day.
               </p>
             </div>
           </div>
