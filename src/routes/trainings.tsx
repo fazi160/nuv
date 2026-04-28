@@ -134,8 +134,8 @@ function Hero() {
           className="max-w-4xl text-5xl lg:text-7xl font-bold tracking-tighter leading-[1.02] animate-fade-up"
           style={{ animationDelay: "0.1s" }}
         >
-          Website Development, Mobile App Development, DevOps,{" "}
-          <span className="text-gradient">Cybersecurity and AI</span>.
+          Web and Mobile App Development, DevOps,{" "}
+          <span className="text-gradient">Cybersecurity and more</span>.
         </h1>
         <p
           className="mt-6 max-w-2xl text-lg text-muted-foreground animate-fade-up"
