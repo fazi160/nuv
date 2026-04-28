@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SectionHeader } from "@/components/SectionHeader";
+import { Code2, Server, ShieldCheck, Users2, BrainCircuit, TestTube2, type LucideIcon } from "lucide-react";
 
 export const Route = createFileRoute("/trainings")({
   head: () => ({
