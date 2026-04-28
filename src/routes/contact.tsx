@@ -21,7 +21,7 @@ export const Route = createFileRoute("/contact")({
   component: Page,
 });
 
-const SERVICES = ["Recruitment", "IT Services", "Staff Augmentation", "Not sure yet"];
+const SERVICES = ["HR Services", "IT Services", "Trainings", "Not sure yet"];
 
 function Page() {
   const [submitted, setSubmitted] = useState(false);
@@ -52,9 +52,8 @@ function Page() {
             <SectionHeader eyebrow="Direct Channels" title={<>Reach the team.</>} />
             <div className="space-y-6">
               {[
-                ["EMAIL", "ops@axiomcore.io"],
-                ["VOICE", "+1 (415) 555-0142"],
-                ["HQ", "Stockholm · Berlin · NYC"],
+                ["EMAIL", "nuvoinformatics@gmail.com"],
+                ["ADDRESS", "1st Floor, Nest Ernakulam, Kerala, India"],
               ].map(([l, v]) => (
                 <div key={l} className="border border-border p-5 hover:border-primary transition-colors">
                   <div className="font-mono text-[11px] uppercase tracking-widest text-muted-foreground">{l}</div>
