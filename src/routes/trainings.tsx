@@ -63,12 +63,11 @@ function Page() {
           <div className="mt-16 grid gap-px bg-border md:grid-cols-2 lg:grid-cols-3">
             {PROGRAMS.map((p, i) => (
               <div
-                key={p.code}
+                key={p.t}
                 className="bg-background p-8 animate-fade-up"
                 style={{ animationDelay: `${i * 0.06}s` }}
               >
-                <div className="font-mono text-[11px] uppercase tracking-widest text-primary">{p.code}</div>
-                <h3 className="mt-4 text-xl font-bold">{p.t}</h3>
+                <h3 className="text-xl font-bold">{p.t}</h3>
                 <p className="mt-2 text-sm text-muted-foreground">{p.d}</p>
               </div>
             ))}
