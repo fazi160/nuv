@@ -49,16 +49,16 @@ function Page() {
             title={<>We recruit where <span className="text-gradient">precision matters most</span>.</>}
           />
           <div className="mt-16 grid gap-px bg-border md:grid-cols-2 lg:grid-cols-3">
-            {SPECIALTIES.map(([t, d], i) => (
+            {SPECIALTIES.map(([t, d, Icon], i) => (
               <div
                 key={t}
                 className="bg-background p-8 animate-fade-up"
                 style={{ animationDelay: `${i * 0.06}s` }}
               >
-                <div className="font-mono text-[11px] uppercase tracking-widest text-primary">
-                  {String(i + 1).padStart(2, "0")}
+                <div className="size-12 grid place-items-center bg-gradient-brand text-primary-foreground glow-brand">
+                  <Icon className="size-6" strokeWidth={1.75} />
                 </div>
-                <h3 className="mt-4 text-xl font-bold">{t}</h3>
+                <h3 className="mt-5 text-xl font-bold">{t}</h3>
                 <p className="mt-2 text-sm text-muted-foreground">{d}</p>
               </div>
             ))}
