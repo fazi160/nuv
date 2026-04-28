@@ -73,14 +73,14 @@ function Page() {
             description="Payroll, statutory, policy and audit — operated by senior HR practitioners so your people function runs without variance."
           />
           <div className="mt-16 grid gap-px bg-border md:grid-cols-2">
-            {HR_SERVICES.map(([t, d], i) => (
+            {HR_SERVICES.map(([t, d, Icon], i) => (
               <div
                 key={t}
                 className="bg-surface p-8 animate-fade-up flex gap-6"
                 style={{ animationDelay: `${i * 0.08}s` }}
               >
-                <div className="shrink-0 size-10 bg-gradient-brand grid place-items-center font-mono text-xs font-bold text-primary-foreground">
-                  {String(i + 1).padStart(2, "0")}
+                <div className="shrink-0 size-12 bg-gradient-brand grid place-items-center text-primary-foreground glow-brand">
+                  <Icon className="size-6" strokeWidth={1.75} />
                 </div>
                 <div>
                   <h3 className="text-xl font-bold tracking-tight">{t}</h3>
