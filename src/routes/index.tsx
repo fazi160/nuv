@@ -40,10 +40,10 @@ const SERVICES = [
   },
   {
     code: "03",
-    name: "Staff Augmentation",
-    to: "/staff-augmentation" as const,
+    name: "Trainings",
+    to: "/trainings" as const,
     blurb:
-      "Inject elite engineering pods directly into your roadmap. Scale capacity without restructuring the company.",
+      "IT-focused trainings: website & mobile app development, DevOps, cybersecurity and tailored corporate programs.",
     metric: "48h to deploy",
   },
 ];
