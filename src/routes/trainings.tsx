@@ -68,14 +68,17 @@ function Page() {
             description="Every program is designed and delivered by senior engineers actively shipping in production — not career trainers."
           />
           <div className="mt-16 grid gap-px bg-border md:grid-cols-2 lg:grid-cols-3">
-            {PROGRAMS.map((p, i) => (
+            {PROGRAMS.map(({ t, d, Icon }, i) => (
               <div
-                key={p.t}
+                key={t}
                 className="bg-background p-8 animate-fade-up"
                 style={{ animationDelay: `${i * 0.06}s` }}
               >
-                <h3 className="text-xl font-bold">{p.t}</h3>
-                <p className="mt-2 text-sm text-muted-foreground">{p.d}</p>
+                <div className="size-12 grid place-items-center bg-gradient-brand text-primary-foreground glow-brand">
+                  <Icon className="size-6" strokeWidth={1.75} />
+                </div>
+                <h3 className="mt-5 text-xl font-bold">{t}</h3>
+                <p className="mt-2 text-sm text-muted-foreground">{d}</p>
               </div>
             ))}
           </div>
