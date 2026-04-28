@@ -27,7 +27,7 @@ export function SiteFooter() {
           <ul className="space-y-2 text-sm">
             <li><Link to="/recruitment" className="hover:text-primary transition-colors">HR Services</Link></li>
             <li><Link to="/it-services" className="hover:text-primary transition-colors">IT Services</Link></li>
-            <li><Link to="/staff-augmentation" className="hover:text-primary transition-colors">Staff Augmentation</Link></li>
+            <li><Link to="/trainings" className="hover:text-primary transition-colors">Trainings</Link></li>
           </ul>
         </div>
         <div>

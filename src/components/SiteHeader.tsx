@@ -3,7 +3,7 @@ import { Link } from "@tanstack/react-router";
 const NAV = [
   { to: "/recruitment", label: "HR_Services" },
   { to: "/it-services", label: "IT_Services" },
-  { to: "/staff-augmentation", label: "Augmentation" },
+  { to: "/trainings", label: "Trainings" },
   { to: "/about", label: "About" },
   { to: "/contact", label: "Contact" },
 ] as const;

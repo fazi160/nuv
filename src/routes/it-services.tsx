@@ -28,6 +28,7 @@ const CAPABILITIES = [
   { code: "DAT", t: "Data Platforms", d: "Warehouses, lakes, streaming pipelines, governance." },
   { code: "MGD", t: "Managed Services", d: "24/7 SRE coverage with named senior engineers — not an L1 tier." },
   { code: "MOD", t: "Modernization", d: "Legacy → cloud-native. Zero-downtime cutovers, measured deliveries." },
+  { code: "WEB", t: "Website & Product Development", d: "Custom websites, web apps and full product builds — design, engineering and launch under one roof." },
 ];
 
 function Page() {
