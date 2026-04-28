@@ -67,7 +67,7 @@ function Page() {
               </div>
               <div className="mt-3 text-2xl font-bold">Within 4 business hours.</div>
               <p className="mt-2 text-sm text-muted-foreground">
-                Mon–Fri · 10:00 AM – 06:00 PM IST. After hours, expect a reply by 10:00 next business day.
+                Mon–Fri · 09:00 AM – 06:00 PM IST. After hours, expect a reply by 10:00 next business day.
               </p>
             </div>
           </div>
