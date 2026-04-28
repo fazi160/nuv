@@ -120,14 +120,12 @@ function Hero() {
         style={{ background: "var(--gradient-glow)" }}
       />
       <div className="relative mx-auto max-w-[1440px] px-6 md:px-8 py-24 lg:py-32">
-        <div className="font-mono text-[11px] uppercase tracking-[0.25em] text-primary animate-fade-up">
-          Module 03 · Trainings
-        </div>
         <h1
-          className="mt-6 max-w-4xl text-5xl lg:text-7xl font-bold tracking-tighter leading-[1.02] animate-fade-up"
+          className="max-w-4xl text-5xl lg:text-7xl font-bold tracking-tighter leading-[1.02] animate-fade-up"
           style={{ animationDelay: "0.1s" }}
         >
-          Skills that <span className="text-gradient">ship</span>.
+          Website Development, Mobile App Development, DevOps,{" "}
+          <span className="text-gradient">Cybersecurity and AI</span>.
         </h1>
         <p
           className="mt-6 max-w-2xl text-lg text-muted-foreground animate-fade-up"
