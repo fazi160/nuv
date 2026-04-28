@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SectionHeader } from "@/components/SectionHeader";
+import { Cloud, Cog, ShieldCheck, Database, Headphones, Rocket, Globe, type LucideIcon } from "lucide-react";
 
 export const Route = createFileRoute("/it-services")({
   head: () => ({
