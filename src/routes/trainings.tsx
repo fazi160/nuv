@@ -23,32 +23,26 @@ export const Route = createFileRoute("/trainings")({
 
 const PROGRAMS = [
   {
-    code: "TR1",
     t: "Website & Mobile App Development",
     d: "Full-stack web (React, Next.js, Node) and mobile (React Native, Flutter) bootcamps — from fundamentals to deployment.",
   },
   {
-    code: "TR2",
     t: "DevOps Engineering",
     d: "CI/CD pipelines, Docker, Kubernetes, Terraform, observability and cloud-native operations on AWS / Azure / GCP.",
   },
   {
-    code: "TR3",
     t: "Cybersecurity Training",
     d: "Defensive and offensive security: network hardening, OWASP, SIEM, ethical hacking, incident response, compliance.",
   },
   {
-    code: "TR4",
     t: "Corporate Trainings",
-    d: "Tailored upskilling for engineering teams — Agile, cloud transformation, AI literacy, and leadership tracks.",
+    d: "Tailored upskilling for engineering and business teams — Agile, cloud transformation, AI literacy, plus management trainings including HR, soft skills, role management, leadership, change management and employee engagement.",
   },
   {
-    code: "TR5",
     t: "Data & AI",
     d: "Python for data, SQL, machine learning, LLM application development and MLOps fundamentals.",
   },
   {
-    code: "TR6",
     t: "Quality Engineering",
     d: "Manual & automated testing, Selenium, Cypress, Playwright, performance and API testing.",
   },
