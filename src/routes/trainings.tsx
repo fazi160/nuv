@@ -23,32 +23,26 @@ export const Route = createFileRoute("/trainings")({
 
 const PROGRAMS = [
   {
-    code: "TR1",
     t: "Website & Mobile App Development",
     d: "Full-stack web (React, Next.js, Node) and mobile (React Native, Flutter) bootcamps — from fundamentals to deployment.",
   },
   {
-    code: "TR2",
     t: "DevOps Engineering",
     d: "CI/CD pipelines, Docker, Kubernetes, Terraform, observability and cloud-native operations on AWS / Azure / GCP.",
   },
   {
-    code: "TR3",
     t: "Cybersecurity Training",
     d: "Defensive and offensive security: network hardening, OWASP, SIEM, ethical hacking, incident response, compliance.",
   },
   {
-    code: "TR4",
     t: "Corporate Trainings",
-    d: "Tailored upskilling for engineering teams — Agile, cloud transformation, AI literacy, and leadership tracks.",
+    d: "Tailored upskilling for engineering and business teams — Agile, cloud transformation, AI literacy, plus management trainings including HR, soft skills, role management, leadership, change management and employee engagement.",
   },
   {
-    code: "TR5",
     t: "Data & AI",
     d: "Python for data, SQL, machine learning, LLM application development and MLOps fundamentals.",
   },
   {
-    code: "TR6",
     t: "Quality Engineering",
     d: "Manual & automated testing, Selenium, Cypress, Playwright, performance and API testing.",
   },
@@ -69,12 +63,11 @@ function Page() {
           <div className="mt-16 grid gap-px bg-border md:grid-cols-2 lg:grid-cols-3">
             {PROGRAMS.map((p, i) => (
               <div
-                key={p.code}
+                key={p.t}
                 className="bg-background p-8 animate-fade-up"
                 style={{ animationDelay: `${i * 0.06}s` }}
               >
-                <div className="font-mono text-[11px] uppercase tracking-widest text-primary">{p.code}</div>
-                <h3 className="mt-4 text-xl font-bold">{p.t}</h3>
+                <h3 className="text-xl font-bold">{p.t}</h3>
                 <p className="mt-2 text-sm text-muted-foreground">{p.d}</p>
               </div>
             ))}
@@ -127,14 +120,12 @@ function Hero() {
         style={{ background: "var(--gradient-glow)" }}
       />
       <div className="relative mx-auto max-w-[1440px] px-6 md:px-8 py-24 lg:py-32">
-        <div className="font-mono text-[11px] uppercase tracking-[0.25em] text-primary animate-fade-up">
-          Module 03 · Trainings
-        </div>
         <h1
-          className="mt-6 max-w-4xl text-5xl lg:text-7xl font-bold tracking-tighter leading-[1.02] animate-fade-up"
+          className="max-w-4xl text-5xl lg:text-7xl font-bold tracking-tighter leading-[1.02] animate-fade-up"
           style={{ animationDelay: "0.1s" }}
         >
-          Skills that <span className="text-gradient">ship</span>.
+          Website Development, Mobile App Development, DevOps,{" "}
+          <span className="text-gradient">Cybersecurity and AI</span>.
         </h1>
         <p
           className="mt-6 max-w-2xl text-lg text-muted-foreground animate-fade-up"

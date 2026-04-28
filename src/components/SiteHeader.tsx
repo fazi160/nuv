@@ -30,14 +30,14 @@ export function SiteHeader() {
             </Link>
           ))}
           <Link
-            to="/contact"
+            to="/"
             className="ml-2 my-2 flex items-center bg-gradient-brand px-5 font-bold uppercase tracking-wider text-primary-foreground hover:opacity-90 transition-opacity"
           >
             Initiate →
           </Link>
         </nav>
         <Link
-          to="/contact"
+          to="/"
           className="md:hidden flex items-center bg-gradient-brand px-4 font-mono text-xs font-bold uppercase tracking-wider text-primary-foreground"
         >
           Initiate
