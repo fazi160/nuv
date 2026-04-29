@@ -46,7 +46,7 @@ function Page() {
     <>
       <Hero />
       <section className="border-b border-border">
-        <div className="mx-auto max-w-[1440px] px-6 md:px-8 py-24">
+        <div className="mx-auto max-w-[1440px] px-4 sm:px-6 md:px-8 py-16 sm:py-20 md:py-24">
           <SectionHeader
             eyebrow="Specialties"
             title={<>We recruit where <span className="text-gradient">precision matters most</span>.</>}
@@ -69,7 +69,7 @@ function Page() {
         </div>
       </section>
       <section className="border-b border-border bg-surface">
-        <div className="mx-auto max-w-[1440px] px-6 md:px-8 py-24">
+        <div className="mx-auto max-w-[1440px] px-4 sm:px-6 md:px-8 py-16 sm:py-20 md:py-24">
           <SectionHeader
             eyebrow="HR Services"
             title={<>Beyond hiring — your <span className="text-gradient">complete HR backbone</span>.</>}
@@ -108,7 +108,7 @@ function Hero() {
         className="absolute -top-40 right-0 size-[500px] rounded-full pointer-events-none"
         style={{ background: "var(--gradient-glow)" }}
       />
-      <div className="relative mx-auto max-w-[1440px] px-6 md:px-8 py-24 lg:py-32">
+      <div className="relative mx-auto max-w-[1440px] px-4 sm:px-6 md:px-8 py-16 sm:py-20 lg:py-28">
         <h1 className="max-w-4xl text-5xl lg:text-7xl font-bold tracking-tighter leading-[1.02] animate-fade-up" style={{ animationDelay: "0.1s" }}>
           Talent, machined to <span className="text-gradient">99.8% fit</span>.
         </h1>
@@ -131,7 +131,7 @@ function Process() {
   ];
   return (
     <section className="border-b border-border bg-surface">
-      <div className="mx-auto max-w-[1440px] px-6 md:px-8 py-24">
+      <div className="mx-auto max-w-[1440px] px-4 sm:px-6 md:px-8 py-16 sm:py-20 md:py-24">
         <SectionHeader eyebrow="Process" title={<>How a search runs.</>} />
         <div className="mt-16 grid gap-px bg-border md:grid-cols-4">
           {steps.map(([t, d], i) => (
@@ -151,7 +151,7 @@ function CTA() {
   return (
     <section className="relative overflow-hidden">
       <div className="absolute inset-0 pointer-events-none" style={{ background: "var(--gradient-glow)" }} />
-      <div className="relative mx-auto max-w-[1440px] px-6 md:px-8 py-20 text-center">
+      <div className="relative mx-auto max-w-[1440px] px-4 sm:px-6 md:px-8 py-14 sm:py-16 md:py-20 text-center">
         <h2 className="text-3xl md:text-4xl font-bold tracking-tighter">
           Have a critical role to lock?
         </h2>

@@ -225,7 +225,7 @@ function Index() {
 
       {/* Services */}
       <section className="border-b border-border">
-        <div className="mx-auto max-w-[1440px] px-6 md:px-8 py-24">
+        <div className="mx-auto max-w-[1440px] px-4 sm:px-6 md:px-8 py-16 sm:py-20 md:py-24">
           <SectionHeader
             eyebrow="Service Modules"
             title={<>Three modules. <span className="text-gradient">One operating system</span> for your talent infrastructure.</>}
@@ -257,7 +257,7 @@ function Index() {
 
       {/* Stats */}
       <section className="border-b border-border bg-surface">
-        <div className="mx-auto max-w-[1440px] px-6 md:px-8 py-20 grid grid-cols-2 md:grid-cols-4 gap-px bg-border">
+        <div className="mx-auto max-w-[1440px] px-4 sm:px-6 md:px-8 py-14 sm:py-16 md:py-20 grid grid-cols-2 md:grid-cols-4 gap-px bg-border">
           {STATS.map((s, i) => (
             <div
               key={s.l}
@@ -277,7 +277,7 @@ function Index() {
 
       {/* Methodology */}
       <section className="border-b border-border">
-        <div className="mx-auto max-w-[1440px] px-6 md:px-8 py-24">
+        <div className="mx-auto max-w-[1440px] px-4 sm:px-6 md:px-8 py-16 sm:py-20 md:py-24">
           <SectionHeader
             eyebrow="Methodology"
             title={<>From organizational <span className="text-gradient">deficit</span> to deployed capacity in four phases.</>}
@@ -309,7 +309,7 @@ function Index() {
           className="absolute inset-0 pointer-events-none"
           style={{ background: "var(--gradient-glow)" }}
         />
-        <div className="relative mx-auto max-w-[1440px] px-6 md:px-8 py-24 text-center">
+        <div className="relative mx-auto max-w-[1440px] px-4 sm:px-6 md:px-8 py-16 sm:py-20 md:py-24 text-center">
           <SectionHeader
             align="center"
             eyebrow="Initiate"

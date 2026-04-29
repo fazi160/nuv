@@ -37,7 +37,7 @@ function Page() {
     <>
       <Hero />
       <section className="border-b border-border">
-        <div className="mx-auto max-w-[1440px] px-6 md:px-8 py-24">
+        <div className="mx-auto max-w-[1440px] px-4 sm:px-6 md:px-8 py-16 sm:py-20 md:py-24">
           <SectionHeader
             eyebrow="Capabilities"
             title={<>Built and operated by <span className="text-gradient">senior engineers</span>.</>}
@@ -71,7 +71,7 @@ function Hero() {
     <section className="relative border-b border-border overflow-hidden">
       <div className="absolute inset-0 bg-grid opacity-20 pointer-events-none" />
       <div className="absolute -top-40 left-0 size-[500px] rounded-full pointer-events-none" style={{ background: "var(--gradient-glow)" }} />
-      <div className="relative mx-auto max-w-[1440px] px-6 md:px-8 py-24 lg:py-32">
+      <div className="relative mx-auto max-w-[1440px] px-4 sm:px-6 md:px-8 py-16 sm:py-20 lg:py-28">
         <h1 className="max-w-4xl text-5xl lg:text-7xl font-bold tracking-tighter leading-[1.02] animate-fade-up" style={{ animationDelay: "0.1s" }}>
           Infrastructure that holds <span className="text-gradient">under load</span>.
         </h1>
@@ -93,7 +93,7 @@ function SLA() {
   ];
   return (
     <section className="border-b border-border bg-surface">
-      <div className="mx-auto max-w-[1440px] px-6 md:px-8 py-20">
+      <div className="mx-auto max-w-[1440px] px-4 sm:px-6 md:px-8 py-14 sm:py-16 md:py-20">
         <div className="grid grid-cols-2 md:grid-cols-4 gap-px bg-border">
           {m.map(([v, l], i) => (
             <div key={l} className="bg-surface p-8 animate-fade-up" style={{ animationDelay: `${i * 0.08}s` }}>
@@ -111,7 +111,7 @@ function CTA() {
   return (
     <section className="relative overflow-hidden">
       <div className="absolute inset-0 pointer-events-none" style={{ background: "var(--gradient-glow)" }} />
-      <div className="relative mx-auto max-w-[1440px] px-6 md:px-8 py-20 text-center">
+      <div className="relative mx-auto max-w-[1440px] px-4 sm:px-6 md:px-8 py-14 sm:py-16 md:py-20 text-center">
         <h2 className="text-3xl md:text-4xl font-bold tracking-tighter">Need a partner that owns the outcome?</h2>
         <Link to="/contact" className="mt-8 inline-flex bg-gradient-brand text-primary-foreground px-8 py-4 font-mono text-xs font-bold uppercase tracking-[0.2em] glow-brand">
           Scope an engagement →

@@ -32,7 +32,7 @@ function Page() {
       <section className="relative border-b border-border overflow-hidden">
         <div className="absolute inset-0 bg-grid opacity-20 pointer-events-none" />
         <div className="absolute -top-40 right-0 size-[600px] rounded-full pointer-events-none" style={{ background: "var(--gradient-glow)" }} />
-        <div className="relative mx-auto max-w-[1440px] px-6 md:px-8 py-20 lg:py-28">
+        <div className="relative mx-auto max-w-[1440px] px-4 sm:px-6 md:px-8 py-14 sm:py-16 md:py-20 lg:py-28">
           <div className="font-mono text-[11px] uppercase tracking-[0.25em] text-primary animate-fade-up">
             Contact // Initiate
           </div>
@@ -47,7 +47,7 @@ function Page() {
       </section>
 
       <section className="border-b border-border">
-        <div className="mx-auto max-w-[1440px] px-6 md:px-8 py-20 grid lg:grid-cols-12 gap-16">
+        <div className="mx-auto max-w-[1440px] px-4 sm:px-6 md:px-8 py-14 sm:py-16 md:py-20 grid lg:grid-cols-12 gap-16">
           <div className="lg:col-span-5 space-y-10">
             <SectionHeader eyebrow="Direct Channels" title={<>Reach the team.</>} />
             <div className="space-y-6">
