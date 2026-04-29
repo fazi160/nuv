@@ -91,7 +91,7 @@ function Index() {
             </h1>
 
             <p
-              className="mt-6 max-w-[42ch] text-lg text-muted-foreground text-pretty animate-fade-up"
+              className="mt-6 max-w-[42ch] text-base sm:text-lg text-muted-foreground text-pretty animate-fade-up"
               style={{ animationDelay: "0.2s" }}
             >
               We don't source candidates. We calculate organizational deficits
