@@ -29,6 +29,9 @@ const SPECIALTIES: [string, string, LucideIcon][] = [
   ["Data & ML", "Applied ML, MLOps, data platform, quantitative.", Brain],
   ["Security", "AppSec, cloud security, SRE-adjacent.", ShieldCheck],
   ["Product & Design", "Senior PMs and design leaders for technical products.", Compass],
+  ["HR", "HRBPs, talent partners and people-ops leaders who scale culture with the org.", Users],
+  ["Sales & Marketing", "Quota-carrying AEs, growth, demand gen and brand leaders for revenue compounding.", Megaphone],
+  ["Finance", "Controllers, FP&A, finance leadership — numbers tight, controls tighter.", Landmark],
 ];
 
 const HR_SERVICES: [string, string, LucideIcon][] = [
