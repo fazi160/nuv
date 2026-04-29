@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SectionHeader } from "@/components/SectionHeader";
-import { Crown, Server, Layout, Brain, ShieldCheck, Compass, Wallet, FileCheck2, BookOpen, ClipboardCheck, type LucideIcon } from "lucide-react";
+import { Crown, Server, Layout, Brain, ShieldCheck, Compass, Wallet, FileCheck2, BookOpen, ClipboardCheck, Users, Megaphone, Landmark, type LucideIcon } from "lucide-react";
 
 export const Route = createFileRoute("/recruitment")({
   head: () => ({
