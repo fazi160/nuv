@@ -61,7 +61,7 @@ function Page() {
       <Hero />
 
       <section className="border-b border-border">
-        <div className="mx-auto max-w-[1440px] px-6 md:px-8 py-24">
+        <div className="mx-auto max-w-[1440px] px-4 sm:px-6 md:px-8 py-16 sm:py-20 md:py-24">
           <SectionHeader
             eyebrow="Programs"
             title={<>Curriculum built by <span className="text-gradient">practitioners</span>.</>}
@@ -86,7 +86,7 @@ function Page() {
       </section>
 
       <section className="border-b border-border bg-surface">
-        <div className="mx-auto max-w-[1440px] px-6 md:px-8 py-20">
+        <div className="mx-auto max-w-[1440px] px-4 sm:px-6 md:px-8 py-14 sm:py-16 md:py-20">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-px bg-border">
             {[
               ["2,400+", "Learners trained"],
@@ -105,7 +105,7 @@ function Page() {
 
       <section className="relative overflow-hidden">
         <div className="absolute inset-0 pointer-events-none" style={{ background: "var(--gradient-glow)" }} />
-        <div className="relative mx-auto max-w-[1440px] px-6 md:px-8 py-20 text-center">
+        <div className="relative mx-auto max-w-[1440px] px-4 sm:px-6 md:px-8 py-14 sm:py-16 md:py-20 text-center">
           <h2 className="text-3xl md:text-4xl font-bold tracking-tighter">
             Upskill your team, <span className="text-gradient">on your schedule</span>.
           </h2>
@@ -129,9 +129,9 @@ function Hero() {
         className="absolute -top-40 right-0 size-[500px] rounded-full pointer-events-none"
         style={{ background: "var(--gradient-glow)" }}
       />
-      <div className="relative mx-auto max-w-[1440px] px-6 md:px-8 py-24 lg:py-32">
+      <div className="relative mx-auto max-w-[1440px] px-4 sm:px-6 md:px-8 py-16 sm:py-20 lg:py-28">
         <h1
-          className="max-w-4xl text-5xl lg:text-7xl font-bold tracking-tighter leading-[1.02] animate-fade-up"
+          className="max-w-4xl text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-bold tracking-tighter leading-[1.02] animate-fade-up"
           style={{ animationDelay: "0.1s" }}
         >
           Web and Mobile App Development, DevOps,{" "}

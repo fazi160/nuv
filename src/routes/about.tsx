@@ -34,9 +34,9 @@ function Page() {
       <section className="relative border-b border-border overflow-hidden">
         <div className="absolute inset-0 bg-grid opacity-20 pointer-events-none" />
         <div className="absolute -top-40 left-1/3 size-[600px] rounded-full pointer-events-none" style={{ background: "var(--gradient-glow)" }} />
-        <div className="relative mx-auto max-w-[1440px] px-6 md:px-8 py-24 lg:py-32">
+        <div className="relative mx-auto max-w-[1440px] px-4 sm:px-6 md:px-8 py-16 sm:py-20 lg:py-28">
           <div className="font-mono text-[11px] uppercase tracking-[0.25em] text-primary animate-fade-up">About</div>
-          <h1 className="mt-6 max-w-4xl text-5xl lg:text-7xl font-bold tracking-tighter leading-[1.02] animate-fade-up" style={{ animationDelay: "0.1s" }}>
+          <h1 className="mt-6 max-w-4xl text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-bold tracking-tighter leading-[1.02] animate-fade-up" style={{ animationDelay: "0.1s" }}>
             HR tech, <span className="text-gradient">engineered</span>.
           </h1>
           <p className="mt-6 max-w-2xl text-lg text-muted-foreground animate-fade-up" style={{ animationDelay: "0.2s" }}>
@@ -49,7 +49,7 @@ function Page() {
       </section>
 
       <section className="border-b border-border">
-        <div className="mx-auto max-w-[1440px] px-6 md:px-8 py-24">
+        <div className="mx-auto max-w-[1440px] px-4 sm:px-6 md:px-8 py-16 sm:py-20 md:py-24">
           <SectionHeader eyebrow="Operating Principles" title={<>Four rules. <span className="text-gradient">Non-negotiable</span>.</>} />
           <div className="mt-16 grid gap-px bg-border md:grid-cols-2">
             {principles.map(([t, d], i) => (
@@ -64,7 +64,7 @@ function Page() {
       </section>
 
       <section className="border-b border-border bg-surface">
-        <div className="mx-auto max-w-[1440px] px-6 md:px-8 py-24 grid lg:grid-cols-2 gap-16">
+        <div className="mx-auto max-w-[1440px] px-4 sm:px-6 md:px-8 py-16 sm:py-20 md:py-24 grid lg:grid-cols-2 gap-16">
           <div>
             <SectionHeader eyebrow="Origin" title={<>Why we started.</>} />
           </div>
@@ -85,7 +85,7 @@ function Page() {
 
       <section className="relative overflow-hidden">
         <div className="absolute inset-0 pointer-events-none" style={{ background: "var(--gradient-glow)" }} />
-        <div className="relative mx-auto max-w-[1440px] px-6 md:px-8 py-20 text-center">
+        <div className="relative mx-auto max-w-[1440px] px-4 sm:px-6 md:px-8 py-14 sm:py-16 md:py-20 text-center">
           <h2 className="text-3xl md:text-4xl font-bold tracking-tighter">Ready to talk methodology?</h2>
           <Link to="/contact" className="mt-8 inline-flex bg-gradient-brand text-primary-foreground px-8 py-4 font-mono text-xs font-bold uppercase tracking-[0.2em] glow-brand">
             Open a channel →

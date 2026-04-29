@@ -14,11 +14,11 @@ export function SectionHeader({ eyebrow, title, description, align = "left" }: P
           {eyebrow}
         </div>
       </div>
-      <h2 className="mt-6 text-4xl md:text-5xl font-bold tracking-tighter leading-[1.05] text-balance">
+      <h2 className="mt-6 text-3xl sm:text-4xl md:text-5xl font-bold tracking-tighter leading-[1.05] text-balance">
         {title}
       </h2>
       {description && (
-        <p className="mt-5 text-lg text-muted-foreground text-pretty">{description}</p>
+        <p className="mt-5 text-base sm:text-lg text-muted-foreground text-pretty">{description}</p>
       )}
     </div>
   );

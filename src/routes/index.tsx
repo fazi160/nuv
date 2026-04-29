@@ -72,7 +72,7 @@ function Index() {
 
         <div className="relative mx-auto max-w-[1440px] grid grid-cols-1 lg:grid-cols-12 border-x border-border">
           {/* Left */}
-          <div className="lg:col-span-5 border-r border-border p-10 lg:p-16 flex flex-col justify-center">
+          <div className="lg:col-span-5 border-b lg:border-b-0 border-r-0 lg:border-r border-border p-6 sm:p-10 lg:p-16 flex flex-col justify-center">
             <div className="mb-8 flex items-center gap-4 animate-fade-up">
               <div className="h-px w-8 bg-gradient-brand" />
               <div className="font-mono text-[11px] uppercase tracking-[0.25em] text-primary inline-flex items-center gap-2">
@@ -82,7 +82,7 @@ function Index() {
             </div>
 
             <h1
-              className="text-5xl lg:text-6xl xl:text-7xl font-bold tracking-tighter leading-[1.02] text-balance animate-fade-up"
+              className="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-bold tracking-tighter leading-[1.02] text-balance animate-fade-up"
               style={{ animationDelay: "0.1s" }}
             >
               Structural <span className="text-gradient">alignment</span>,
@@ -91,7 +91,7 @@ function Index() {
             </h1>
 
             <p
-              className="mt-6 max-w-[42ch] text-lg text-muted-foreground text-pretty animate-fade-up"
+              className="mt-6 max-w-[42ch] text-base sm:text-lg text-muted-foreground text-pretty animate-fade-up"
               style={{ animationDelay: "0.2s" }}
             >
               We don't source candidates. We calculate organizational deficits
@@ -120,7 +120,7 @@ function Index() {
           </div>
 
           {/* Right — interface mock */}
-          <div className="lg:col-span-7 bg-surface p-8 lg:p-16 relative flex items-center justify-center min-h-[520px]">
+          <div className="lg:col-span-7 bg-surface p-4 sm:p-8 lg:p-16 relative flex items-center justify-center min-h-[420px] sm:min-h-[520px]">
             <div className="w-full max-w-xl border border-border bg-background panel-shadow animate-scale-in">
               <div className="border-b border-border px-4 py-3 flex justify-between items-center bg-panel">
                 <span className="text-[11px] font-mono text-muted-foreground">
@@ -225,7 +225,7 @@ function Index() {
 
       {/* Services */}
       <section className="border-b border-border">
-        <div className="mx-auto max-w-[1440px] px-6 md:px-8 py-24">
+        <div className="mx-auto max-w-[1440px] px-4 sm:px-6 md:px-8 py-16 sm:py-20 md:py-24">
           <SectionHeader
             eyebrow="Service Modules"
             title={<>Three modules. <span className="text-gradient">One operating system</span> for your talent infrastructure.</>}
@@ -257,7 +257,7 @@ function Index() {
 
       {/* Stats */}
       <section className="border-b border-border bg-surface">
-        <div className="mx-auto max-w-[1440px] px-6 md:px-8 py-20 grid grid-cols-2 md:grid-cols-4 gap-px bg-border">
+        <div className="mx-auto max-w-[1440px] px-4 sm:px-6 md:px-8 py-14 sm:py-16 md:py-20 grid grid-cols-2 md:grid-cols-4 gap-px bg-border">
           {STATS.map((s, i) => (
             <div
               key={s.l}
@@ -277,7 +277,7 @@ function Index() {
 
       {/* Methodology */}
       <section className="border-b border-border">
-        <div className="mx-auto max-w-[1440px] px-6 md:px-8 py-24">
+        <div className="mx-auto max-w-[1440px] px-4 sm:px-6 md:px-8 py-16 sm:py-20 md:py-24">
           <SectionHeader
             eyebrow="Methodology"
             title={<>From organizational <span className="text-gradient">deficit</span> to deployed capacity in four phases.</>}
@@ -309,7 +309,7 @@ function Index() {
           className="absolute inset-0 pointer-events-none"
           style={{ background: "var(--gradient-glow)" }}
         />
-        <div className="relative mx-auto max-w-[1440px] px-6 md:px-8 py-24 text-center">
+        <div className="relative mx-auto max-w-[1440px] px-4 sm:px-6 md:px-8 py-16 sm:py-20 md:py-24 text-center">
           <SectionHeader
             align="center"
             eyebrow="Initiate"
