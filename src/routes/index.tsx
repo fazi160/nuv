@@ -72,7 +72,7 @@ function Index() {
 
         <div className="relative mx-auto max-w-[1440px] grid grid-cols-1 lg:grid-cols-12 border-x border-border">
           {/* Left */}
-          <div className="lg:col-span-5 border-r border-border p-10 lg:p-16 flex flex-col justify-center">
+          <div className="lg:col-span-5 border-b lg:border-b-0 border-r-0 lg:border-r border-border p-6 sm:p-10 lg:p-16 flex flex-col justify-center">
             <div className="mb-8 flex items-center gap-4 animate-fade-up">
               <div className="h-px w-8 bg-gradient-brand" />
               <div className="font-mono text-[11px] uppercase tracking-[0.25em] text-primary inline-flex items-center gap-2">
@@ -82,7 +82,7 @@ function Index() {
             </div>
 
             <h1
-              className="text-5xl lg:text-6xl xl:text-7xl font-bold tracking-tighter leading-[1.02] text-balance animate-fade-up"
+              className="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-bold tracking-tighter leading-[1.02] text-balance animate-fade-up"
               style={{ animationDelay: "0.1s" }}
             >
               Structural <span className="text-gradient">alignment</span>,
