@@ -36,7 +36,7 @@ function Page() {
         <div className="absolute -top-40 left-1/3 size-[600px] rounded-full pointer-events-none" style={{ background: "var(--gradient-glow)" }} />
         <div className="relative mx-auto max-w-[1440px] px-4 sm:px-6 md:px-8 py-16 sm:py-20 lg:py-28">
           <div className="font-mono text-[11px] uppercase tracking-[0.25em] text-primary animate-fade-up">About</div>
-          <h1 className="mt-6 max-w-4xl text-5xl lg:text-7xl font-bold tracking-tighter leading-[1.02] animate-fade-up" style={{ animationDelay: "0.1s" }}>
+          <h1 className="mt-6 max-w-4xl text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-bold tracking-tighter leading-[1.02] animate-fade-up" style={{ animationDelay: "0.1s" }}>
             HR tech, <span className="text-gradient">engineered</span>.
           </h1>
           <p className="mt-6 max-w-2xl text-lg text-muted-foreground animate-fade-up" style={{ animationDelay: "0.2s" }}>
