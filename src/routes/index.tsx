@@ -120,7 +120,7 @@ function Index() {
           </div>
 
           {/* Right — interface mock */}
-          <div className="lg:col-span-7 bg-surface p-8 lg:p-16 relative flex items-center justify-center min-h-[520px]">
+          <div className="lg:col-span-7 bg-surface p-4 sm:p-8 lg:p-16 relative flex items-center justify-center min-h-[420px] sm:min-h-[520px]">
             <div className="w-full max-w-xl border border-border bg-background panel-shadow animate-scale-in">
               <div className="border-b border-border px-4 py-3 flex justify-between items-center bg-panel">
                 <span className="text-[11px] font-mono text-muted-foreground">
