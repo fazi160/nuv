@@ -1,29 +1,9 @@
-import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
 import { SectionHeader } from "@/components/SectionHeader";
 
-export const Route = createFileRoute("/contact")({
-  head: () => ({
-    meta: [
-      { title: "Contact — Nuvo Informatics" },
-      {
-        name: "description",
-        content:
-          "Open a channel. 30-minute diagnostic to surface deficits and propose a sequencing plan.",
-      },
-      { property: "og:title", content: "Contact — Nuvo Informatics" },
-      {
-        property: "og:description",
-        content: "Initiate sequence. Book a diagnostic with the Nuvo Informatics team.",
-      },
-    ],
-  }),
-  component: Page,
-});
-
 const SERVICES = ["HR Services", "IT Services", "Trainings", "Not sure yet"];
 
-function Page() {
+export default function Contact() {
   const [submitted, setSubmitted] = useState(false);
   const [service, setService] = useState(SERVICES[0]);
 
@@ -31,17 +11,26 @@ function Page() {
     <>
       <section className="relative border-b border-border overflow-hidden">
         <div className="absolute inset-0 bg-grid opacity-20 pointer-events-none" />
-        <div className="absolute -top-40 right-0 size-[600px] rounded-full pointer-events-none" style={{ background: "var(--gradient-glow)" }} />
+        <div
+          className="absolute -top-40 right-0 size-[600px] rounded-full pointer-events-none"
+          style={{ background: "var(--gradient-glow)" }}
+        />
         <div className="relative mx-auto max-w-[1440px] px-4 sm:px-6 md:px-8 py-14 sm:py-16 md:py-20 lg:py-28">
           <div className="font-mono text-[11px] uppercase tracking-[0.25em] text-primary animate-fade-up">
             Contact // Initiate
           </div>
-          <h1 className="mt-6 max-w-4xl text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-bold tracking-tighter leading-[1.02] animate-fade-up" style={{ animationDelay: "0.1s" }}>
+          <h1
+            className="mt-6 max-w-4xl text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-bold tracking-tighter leading-[1.02] animate-fade-up"
+            style={{ animationDelay: "0.1s" }}
+          >
             Open a <span className="text-gradient">channel</span>.
           </h1>
-          <p className="mt-6 max-w-2xl text-lg text-muted-foreground animate-fade-up" style={{ animationDelay: "0.2s" }}>
-            A 30-minute diagnostic. We surface deficits and propose a sequencing
-            plan — no obligation, no pipeline games.
+          <p
+            className="mt-6 max-w-2xl text-lg text-muted-foreground animate-fade-up"
+            style={{ animationDelay: "0.2s" }}
+          >
+            A 30-minute diagnostic. We surface deficits and propose a sequencing plan — no
+            obligation, no pipeline games.
           </p>
         </div>
       </section>
@@ -55,8 +44,13 @@ function Page() {
                 ["EMAIL", "nuvoinformatics@gmail.com"],
                 ["ADDRESS", "1st Floor, Nest, Ernakulam, Kerala, India"],
               ].map(([l, v]) => (
-                <div key={l} className="border border-border p-5 hover:border-primary transition-colors">
-                  <div className="font-mono text-[11px] uppercase tracking-widest text-muted-foreground">{l}</div>
+                <div
+                  key={l}
+                  className="border border-border p-5 hover:border-primary transition-colors"
+                >
+                  <div className="font-mono text-[11px] uppercase tracking-widest text-muted-foreground">
+                    {l}
+                  </div>
                   <div className="mt-2 font-mono text-base">{v}</div>
                 </div>
               ))}
@@ -67,14 +61,18 @@ function Page() {
               </div>
               <div className="mt-3 text-2xl font-bold">Within 4 business hours.</div>
               <p className="mt-2 text-sm text-muted-foreground">
-                Mon–Fri · 09:00 AM – 06:00 PM IST. After hours, expect a reply by 10:00 AM next business day.
+                Mon–Fri · 09:00 AM – 06:00 PM IST. After hours, expect a reply by 10:00 AM next
+                business day.
               </p>
             </div>
           </div>
 
           <div className="lg:col-span-7">
             <form
-              onSubmit={(e) => { e.preventDefault(); setSubmitted(true); }}
+              onSubmit={(e) => {
+                e.preventDefault();
+                setSubmitted(true);
+              }}
               className="border border-border bg-surface p-8 panel-shadow"
             >
               {submitted ? (
@@ -104,11 +102,7 @@ function Page() {
                           key={s}
                           type="button"
                           onClick={() => setService(s)}
-                          className={`font-mono text-[11px] uppercase tracking-widest border p-3 transition-colors ${
-                            service === s
-                              ? "border-primary bg-neon-soft text-primary"
-                              : "border-border text-muted-foreground hover:text-foreground"
-                          }`}
+                          className={`font-mono text-[11px] uppercase tracking-widest border p-3 transition-colors ${service === s ? "border-primary bg-neon-soft text-primary" : "border-border text-muted-foreground hover:text-foreground"}`}
                         >
                           {s}
                         </button>
@@ -144,8 +138,16 @@ function Page() {
 }
 
 function Field({
-  label, name, type = "text", required,
-}: { label: string; name: string; type?: string; required?: boolean }) {
+  label,
+  name,
+  type = "text",
+  required,
+}: {
+  label: string;
+  name: string;
+  type?: string;
+  required?: boolean;
+}) {
   return (
     <div>
       <label className="font-mono text-[11px] uppercase tracking-widest text-muted-foreground">

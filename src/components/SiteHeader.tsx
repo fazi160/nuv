@@ -1,4 +1,4 @@
-import { Link } from "@tanstack/react-router";
+import { Link, NavLink } from "react-router-dom";
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
 
@@ -8,7 +8,7 @@ const NAV = [
   { to: "/trainings", label: "Trainings" },
   { to: "/about", label: "About" },
   { to: "/contact", label: "Contact" },
-] as const;
+];
 
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
@@ -23,14 +23,15 @@ export function SiteHeader() {
         </Link>
         <nav className="hidden h-full items-stretch font-mono text-xs md:flex">
           {NAV.map((item) => (
-            <Link
+            <NavLink
               key={item.to}
               to={item.to}
-              className="flex items-center border-l border-border px-5 text-muted-foreground transition-colors hover:text-foreground"
-              activeProps={{ className: "text-primary" }}
+              className={({ isActive }) =>
+                `flex items-center border-l border-border px-5 text-muted-foreground transition-colors hover:text-foreground ${isActive ? "text-primary" : ""}`
+              }
             >
               {item.label}
-            </Link>
+            </NavLink>
           ))}
           <Link
             to="/"
@@ -52,15 +53,16 @@ export function SiteHeader() {
       {open && (
         <nav className="md:hidden border-t border-border bg-background/95 backdrop-blur-md font-mono text-xs">
           {NAV.map((item) => (
-            <Link
+            <NavLink
               key={item.to}
               to={item.to}
               onClick={() => setOpen(false)}
-              className="block border-b border-border px-4 py-4 text-muted-foreground hover:text-foreground hover:bg-surface transition-colors"
-              activeProps={{ className: "text-primary" }}
+              className={({ isActive }) =>
+                `block border-b border-border px-4 py-4 text-muted-foreground hover:text-foreground hover:bg-surface transition-colors ${isActive ? "text-primary" : ""}`
+              }
             >
               {item.label}
-            </Link>
+            </NavLink>
           ))}
           <Link
             to="/"

@@ -1,4 +1,4 @@
-import { Link } from "@tanstack/react-router";
+import { Link } from "react-router-dom";
 import { Linkedin, Instagram, Facebook } from "lucide-react";
 
 export function SiteFooter() {
@@ -13,8 +13,8 @@ export function SiteFooter() {
             </span>
           </div>
           <p className="mt-4 max-w-md text-sm text-muted-foreground">
-            HR Tech engineered for precision. We machine the exact talent and
-            technical capacity required to lock your roadmap into place.
+            HR Tech engineered for precision. We machine the exact talent and technical capacity
+            required to lock your roadmap into place.
           </p>
           <div className="mt-6 inline-flex items-center gap-2 border border-border bg-background px-3 py-1.5 font-mono text-[11px] uppercase tracking-widest text-muted-foreground">
             <span className="size-1.5 rounded-full bg-primary animate-pulse-dot" />
@@ -55,9 +55,21 @@ export function SiteFooter() {
             Services
           </div>
           <ul className="space-y-2 text-sm">
-            <li><Link to="/recruitment" className="hover:text-primary transition-colors">HR Services</Link></li>
-            <li><Link to="/it-services" className="hover:text-primary transition-colors">IT Services</Link></li>
-            <li><Link to="/trainings" className="hover:text-primary transition-colors">Trainings</Link></li>
+            <li>
+              <Link to="/recruitment" className="hover:text-primary transition-colors">
+                HR Services
+              </Link>
+            </li>
+            <li>
+              <Link to="/it-services" className="hover:text-primary transition-colors">
+                IT Services
+              </Link>
+            </li>
+            <li>
+              <Link to="/trainings" className="hover:text-primary transition-colors">
+                Trainings
+              </Link>
+            </li>
           </ul>
         </div>
         <div>
@@ -65,8 +77,16 @@ export function SiteFooter() {
             Company
           </div>
           <ul className="space-y-2 text-sm">
-            <li><Link to="/about" className="hover:text-primary transition-colors">About</Link></li>
-            <li><Link to="/contact" className="hover:text-primary transition-colors">Contact</Link></li>
+            <li>
+              <Link to="/about" className="hover:text-primary transition-colors">
+                About
+              </Link>
+            </li>
+            <li>
+              <Link to="/contact" className="hover:text-primary transition-colors">
+                Contact
+              </Link>
+            </li>
           </ul>
         </div>
       </div>

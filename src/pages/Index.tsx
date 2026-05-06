@@ -1,31 +1,11 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { Link } from "react-router-dom";
 import { SectionHeader } from "@/components/SectionHeader";
-
-export const Route = createFileRoute("/")({
-  head: () => ({
-    meta: [
-      { title: "Nuvo Informatics — HR Tech for Recruitment, IT & Staff Augmentation" },
-      {
-        name: "description",
-        content:
-          "Calculate organizational deficits and machine the exact technical talent and IT capacity required. Recruitment, IT services and embedded pods.",
-      },
-      { property: "og:title", content: "Nuvo Informatics — HR Tech, Engineered" },
-      {
-        property: "og:description",
-        content:
-          "Recruitment, IT services and staff augmentation for organizations that don't tolerate variance.",
-      },
-    ],
-  }),
-  component: Index,
-});
 
 const SERVICES = [
   {
     code: "01",
     name: "HR Services",
-    to: "/recruitment" as const,
+    to: "/recruitment",
     blurb:
       "Recruitment, payroll, statutory compliance, HR policy and audit — your complete people function, operated with precision.",
     metric: "14d avg time-to-lock",
@@ -33,7 +13,7 @@ const SERVICES = [
   {
     code: "02",
     name: "IT Services",
-    to: "/it-services" as const,
+    to: "/it-services",
     blurb:
       "Cloud, infrastructure, security and managed services delivered by senior engineers — not ticket queues.",
     metric: "99.98% uptime SLA",
@@ -41,7 +21,7 @@ const SERVICES = [
   {
     code: "03",
     name: "Trainings",
-    to: "/trainings" as const,
+    to: "/trainings",
     blurb:
       "IT-focused trainings: website & mobile app development, DevOps, cybersecurity and tailored corporate programs.",
     metric: "48h to deploy",
@@ -55,7 +35,7 @@ const STATS = [
   { v: "48h", l: "Time to commit" },
 ];
 
-function Index() {
+export default function Index() {
   return (
     <>
       {/* HERO */}
@@ -94,9 +74,9 @@ function Index() {
               className="mt-6 max-w-[42ch] text-base sm:text-lg text-muted-foreground text-pretty animate-fade-up"
               style={{ animationDelay: "0.2s" }}
             >
-              We don't source candidates. We calculate organizational deficits
-              and machine the exact technical talent, IT services and
-              engineering capacity required to lock your roadmap into place.
+              We don't source candidates. We calculate organizational deficits and machine the exact
+              technical talent, IT services and engineering capacity required to lock your roadmap
+              into place.
             </p>
 
             <div
@@ -165,18 +145,14 @@ function Index() {
                       MK
                     </div>
                     <div>
-                      <div className="text-sm font-bold uppercase tracking-wide">
-                        M. Kensley
-                      </div>
+                      <div className="text-sm font-bold uppercase tracking-wide">M. Kensley</div>
                       <div className="mt-1 text-[11px] font-mono text-muted-foreground">
                         Prev: HFT architecture
                       </div>
                     </div>
                   </div>
                   <div className="text-right">
-                    <div className="font-mono text-sm font-bold text-primary">
-                      99.84% FIT
-                    </div>
+                    <div className="font-mono text-sm font-bold text-primary">99.84% FIT</div>
                     <div className="mt-1 font-mono text-[10px] uppercase tracking-widest text-muted-foreground">
                       Variance: 0.0016
                     </div>
@@ -213,10 +189,17 @@ function Index() {
           </div>
           <div className="flex-1 overflow-hidden relative">
             <div className="flex gap-12 animate-marquee whitespace-nowrap font-bold text-lg tracking-tight text-muted-foreground/70">
-              {[..."NORDIC HELIX • OBSIDIAN LABS • PARALLAX • KENSEI • VERTEX-9 • CIPHER ROW • LUMEN GRID • HALCYON IO".split(" • "),
-                ..."NORDIC HELIX • OBSIDIAN LABS • PARALLAX • KENSEI • VERTEX-9 • CIPHER ROW • LUMEN GRID • HALCYON IO".split(" • ")
+              {[
+                ..."NORDIC HELIX • OBSIDIAN LABS • PARALLAX • KENSEI • VERTEX-9 • CIPHER ROW • LUMEN GRID • HALCYON IO".split(
+                  " • ",
+                ),
+                ..."NORDIC HELIX • OBSIDIAN LABS • PARALLAX • KENSEI • VERTEX-9 • CIPHER ROW • LUMEN GRID • HALCYON IO".split(
+                  " • ",
+                ),
               ].map((b, i) => (
-                <span key={i} className="hover:text-foreground transition-colors">{b}</span>
+                <span key={i} className="hover:text-foreground transition-colors">
+                  {b}
+                </span>
               ))}
             </div>
           </div>
@@ -228,7 +211,12 @@ function Index() {
         <div className="mx-auto max-w-[1440px] px-4 sm:px-6 md:px-8 py-16 sm:py-20 md:py-24">
           <SectionHeader
             eyebrow="Service Modules"
-            title={<>Three modules. <span className="text-gradient">One operating system</span> for your talent infrastructure.</>}
+            title={
+              <>
+                Three modules. <span className="text-gradient">One operating system</span> for your
+                talent infrastructure.
+              </>
+            }
             description="Engaged independently or composed into a complete HR tech stack — we adapt to your organizational shape, never the reverse."
           />
 
@@ -280,14 +268,35 @@ function Index() {
         <div className="mx-auto max-w-[1440px] px-4 sm:px-6 md:px-8 py-16 sm:py-20 md:py-24">
           <SectionHeader
             eyebrow="Methodology"
-            title={<>From organizational <span className="text-gradient">deficit</span> to deployed capacity in four phases.</>}
+            title={
+              <>
+                From organizational <span className="text-gradient">deficit</span> to deployed
+                capacity in four phases.
+              </>
+            }
           />
           <div className="mt-16 grid gap-px bg-border md:grid-cols-4">
             {[
-              ["01", "Diagnose", "Map the deficit. Quantify variance, surface bottlenecks, define the lock criteria."],
-              ["02", "Calibrate", "Tune sourcing models against your stack, culture, compensation band, and timeline."],
-              ["03", "Lock", "Present a tight shortlist of high-fit candidates. Median 14 days from brief to signed."],
-              ["04", "Sustain", "Embedded check-ins, replacement guarantees, performance telemetry through month 12."],
+              [
+                "01",
+                "Diagnose",
+                "Map the deficit. Quantify variance, surface bottlenecks, define the lock criteria.",
+              ],
+              [
+                "02",
+                "Calibrate",
+                "Tune sourcing models against your stack, culture, compensation band, and timeline.",
+              ],
+              [
+                "03",
+                "Lock",
+                "Present a tight shortlist of high-fit candidates. Median 14 days from brief to signed.",
+              ],
+              [
+                "04",
+                "Sustain",
+                "Embedded check-ins, replacement guarantees, performance telemetry through month 12.",
+              ],
             ].map(([n, t, d], i) => (
               <div
                 key={n}
@@ -313,7 +322,12 @@ function Index() {
           <SectionHeader
             align="center"
             eyebrow="Initiate"
-            title={<>Ready to <span className="text-gradient">eliminate variance</span> from your org chart?</>}
+            title={
+              <>
+                Ready to <span className="text-gradient">eliminate variance</span> from your org
+                chart?
+              </>
+            }
             description="A 30-minute diagnostic call. We surface deficits and propose a sequencing plan — no obligation, no pipeline games."
           />
           <div className="mt-10 flex justify-center">
